@@ -1,0 +1,76 @@
+{
+  "revistas": [
+    {
+      "title": "N°12",
+      "cover": "img/portadas/revista-12.png",
+      "file": "assets/pdf/revista-12.pdf",
+      "visible": true
+    },
+    {
+      "title": "N°11",
+      "cover": "img/portadas/revista-11.png",
+      "file": "assets/pdf/revista-11.pdf",
+      "visible": true
+    },
+    {
+      "title": "N°10",
+      "cover": "img/portadas/revista-10.png",
+      "file": "assets/pdf/revista-10.pdf",
+      "visible": true
+    },
+    {
+      "title": "N°9",
+      "cover": "img/portadas/revista-9.png",
+      "file": "assets/pdf/revista-9.pdf",
+      "visible": true
+    },
+    {
+      "title": "N°8",
+      "cover": "img/portadas/revista-8.png",
+      "file": "assets/pdf/revista-8.pdf",
+      "visible": true
+    },
+    {
+      "title": "N°7",
+      "cover": "img/portadas/revista-7.png",
+      "file": "assets/pdf/revista-7.pdf",
+      "visible": true
+    },
+    {
+      "title": "N°6",
+      "cover": "img/portadas/revista-6.png",
+      "file": "assets/pdf/revista-6.pdf",
+      "visible": false
+    },
+    {
+      "title": "N°5",
+      "cover": "img/portadas/revista-5.png",
+      "file": "assets/pdf/revista-5.pdf",
+      "visible": false
+    },
+    {
+      "title": "N°4",
+      "cover": "img/portadas/revista-4.png",
+      "file": "assets/pdf/revista-4.pdf",
+      "visible": false
+    },
+    {
+      "title": "N°3",
+      "cover": "img/portadas/revista-3.png",
+      "file": "assets/pdf/revista-3.pdf",
+      "visible": false
+    },
+    {
+      "title": "N°2",
+      "cover": "img/portadas/revista-2.png",
+      "file": "assets/pdf/revista-2.pdf",
+      "visible": false
+    },
+    {
+      "title": "N°1",
+      "cover": "img/portadas/revista-1.png",
+      "file": "assets/pdf/revista-1.pdf",
+      "visible": false
+    }
+  ]
+}

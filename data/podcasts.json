@@ -1,0 +1,52 @@
+{
+  "podcasts": [
+    {
+      "title": "N°8",
+      "cover": "img/portadas_podcast/portada-8.png",
+      "audio": "assets/mp3/podcast-audio-8.mp3",
+      "visible": true
+    },
+    {
+      "title": "N°7",
+      "cover": "img/portadas_podcast/portada-7.png",
+      "audio": "assets/mp3/podcast-audio-7.mp3",
+      "visible": true
+    },
+    {
+      "title": "N°6",
+      "cover": "img/portadas_podcast/portada-6.png",
+      "audio": "assets/mp3/podcast-audio-6.mp3",
+      "visible": true
+    },
+    {
+      "title": "N°5",
+      "cover": "img/portadas_podcast/portada-5.png",
+      "audio": "assets/mp3/podcast-audio-5.mp3",
+      "visible": true
+    },
+    {
+      "title": "N°4",
+      "cover": "img/portadas_podcast/portada-4.png",
+      "audio": "assets/mp3/podcast-audio-4.mp3",
+      "visible": false
+    },
+    {
+      "title": "N°3",
+      "cover": "img/portadas_podcast/portada-3.png",
+      "audio": "assets/mp3/podcast-audio-3.mp3",
+      "visible": false
+    },
+    {
+      "title": "N°2",
+      "cover": "img/portadas_podcast/portada-2.png",
+      "audio": "assets/mp3/podcast-audio-2.mp3",
+      "visible": false
+    },
+    {
+      "title": "N°1",
+      "cover": "img/portadas_podcast/portada-1.png",
+      "audio": "assets/mp3/podcast-audio-1.mp3",
+      "visible": false
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podcast Magazine</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css?v=1.0.1">
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <!-- Logo a la izquierda -->
+            <a class="navbar-brand px-3" href="#">
+                <img src="img/logo.png" alt="Logo" style="width: 80px; height: auto;">
+                &nbsp;&nbsp;&nbsp;
+                Podcast Magazine
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">                    
+                    <li class="nav-item px-3"><a class="nav-link" href="#podcast">Podcast</a></li>     
+                    <li class="nav-item px-3"><a class="nav-link" href="#nueva-revista">Magazine</a></li>
+                    <li class="nav-item px-3"><a class="nav-link" href="#revista">Books PDF</a></li> 
+                </ul>
+                <!-- Reproductor de audio personalizado -->
+                <div class="audio-player d-flex align-items-center ms-3">
+                    <span class="me-2 text-white">Chapter 8</span>
+                    &nbsp;&nbsp;&nbsp;
+                    &nbsp;&nbsp;
+                    <audio id="custom-audio" controls>
+                        <source src="assets/mp3/podcast-audio-8.mp3" type="audio/mpeg">
+                    </audio>
+                    &nbsp;&nbsp;&nbsp;
+                    &nbsp;&nbsp;&nbsp;
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Fin barra de navegación -->
+    
+    <!-- Carrusel de imágenes (sólo se ve en pantalla grande) -->
+    <header class="text-center py-2">
+        <!-- Carrusel -->
+        <div id="carousel" class="carousel slide d-none d-md-block" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/carrousel/carrousel-1.png" class="d-block w-100" alt="Imagen 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carrousel/carrousel-2.png" class="d-block w-100" alt="Imagen 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carrousel/carrousel-3.png" class="d-block w-100" alt="Imagen 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carrousel/carrousel-4.png" class="d-block w-100" alt="Imagen 4">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carrousel/carrousel-5.png" class="d-block w-100" alt="Imagen 5">
+                </div>
+            </div>
+            <!-- Controles de navegación -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+    <!-- Fin carrusel -->
+
+    <!-- Sección Podcast -->
+    <section id="podcast" class="py-5 mb-2">
+        <div class="container">
+            <h4 class="text-center mb-4">Podcast Magazine - Listen Our Podcast</h4>
+            <hr>
+            <div class="row">
+                <div class="col-12">
+                    <p>Click on the chapter to listen…</p>
+                    <!-- Reproductor de audio Podcast -->
+                <div class="audio-player-container" id="audio-player-container" style="display:none; text-align: center; margin-top: 20px;">
+                    <audio id="audio-player" controls style="width: 100%; max-width: 500px; margin-bottom: 40px;" controlsList="nodownload">
+                        <source src="" type="audio/mpeg">
+                    </audio>
+                </div> 
+                </div>                                
+                
+                <!-- Contenedor para podcast visibles -->
+                <div id="no-hidden-pods" class="row"></div>
+
+                <!-- Contenedor para podcast ocultos -->
+                <div id="hidden-pods" class="row" style="display:none;"></div>
+
+                <!-- Botón "Ver más" -->
+                <div class="col-12 text-center mt-3">
+                    <button id="show-more-btn-podcast" class="btn btn-primary">See more...</button>
+                </div>                
+            </div>
+        </div>
+    </section>
+    <!-- Fin sección podcast -->
+
+    <!-- Sección versión magazine -->
+    <section id="nueva-revista" class="py-5 mb-2">
+        <div class="container text-center">
+            <h4 class="mb-4">Podcast Magazine - Digital Edition</h4><hr>
+            <a href="#">
+                <img src="img/magazine-cover.png" alt="magazine-digital" width="300"style="border-radius: 8px;">
+            </a>            
+        </div>
+    </section>
+    <!-- Fin sección magazine -->
+
+    <!-- Sección de revista descargable en PDF -->
+    <section id="revista" class="py-5 mb-2">
+        <div class="container">
+            <h4 class="text-center mb-4">E-Books - Downloadable - PDF</h4><hr>
+            <div class="row">
+                
+                <!-- Contenedor para PDFs visibles -->
+                <div id="no-hidden-pdfs" class="row"></div>
+
+                <!-- Contenedor para PDFs ocultos -->
+                <div id="hidden-pdfs" class="row" style="display:none;"></div>
+
+                <!-- Botón "Ver más" -->
+                <div class="col-12 text-center mt-3">
+                    <button id="show-more-btn" class="btn btn-primary">See more...</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Fin sección revista descargable PDF -->
+
+    <footer class="text-center py-3">
+        <br><br>
+        <p>&copy; <span id="current-year"></span> Podcast Magazine. All rights reserved.</p>
+        <br><br>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Enlace al archivo JS -->
+    <script src="js/script.js?v=1.0.1"></script>
+</body>
+</html>
